@@ -90,18 +90,9 @@ figcaption {
   font-size: 0.6em;
 }
 
-/* ---- Planets table specifics ---- */
+/* Planets table specifics */
 table.planets { border-collapse: collapse; }
+table.planets th, table.planets td { border: 1px solid #ddd; text-align: center; }
+table.planets caption { caption-side: top; padding: .4rem; }
 
-/* Draw a black border around the column that contains planet names */
-table.planets th.planet {
-  border-left: 3px solid #000;
-  border-right: 3px solid #000;
-  padding: 0.3rem 0.5rem;
-}
-
-/* (Optional) light grid so rows/cols read cleanly */
-table.planets th, table.planets td {
-  border: 1px solid #ddd;
-  text-align: center;
 }
